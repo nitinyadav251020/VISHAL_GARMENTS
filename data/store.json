@@ -1,0 +1,44 @@
+{
+  "name": "Vishal Garments",
+  "hindiName": "विशाल गारमेंट्स",
+  "tagline": "Premium Men's Fashion in Shikohabad",
+  "rating": 4.8,
+  "totalReviews": 22,
+  "category": "Men's Clothing Store",
+  "address": "Shikohabad, Uttar Pradesh 283141",
+  "phone": "09718711967",
+  "mapCode": "3HQG+2P Shikohabad, Uttar Pradesh",
+  "instagram": "https://www.instagram.com/rao_suraj_yadav_001/",
+  "whatsapp": "https://wa.me/919718711967",
+  "services": [
+    "In-store shopping",
+    "Kerbside pickup",
+    "Delivery"
+  ],
+  "timing": {
+    "open": "9:00 AM",
+    "close": "9:00 PM"
+  },
+  "whyChooseUs": [
+    {
+      "title": "Quality Products",
+      "description": "Premium fabrics and trusted brands - quality you can feel.",
+      "icon": "badge-check"
+    },
+    {
+      "title": "Affordable Prices",
+      "description": "Best value pricing for every budget without compromise.",
+      "icon": "tag"
+    },
+    {
+      "title": "Delivery Available",
+      "description": "Fast home delivery across Shikohabad and nearby areas.",
+      "icon": "truck"
+    },
+    {
+      "title": "Kerbside Pickup",
+      "description": "Order ahead and collect without leaving your vehicle.",
+      "icon": "car"
+    }
+  ]
+}

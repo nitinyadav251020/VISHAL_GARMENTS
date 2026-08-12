@@ -1,0 +1,93 @@
+{
+  "overallRating": 4.8,
+  "totalReviews": 22,
+  "distribution": [
+    { "stars": 5, "count": 18, "percentage": 82 },
+    { "stars": 4, "count": 3, "percentage": 14 },
+    { "stars": 3, "count": 1, "percentage": 5 },
+    { "stars": 2, "count": 0, "percentage": 0 },
+    { "stars": 1, "count": 0, "percentage": 0 }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "text": "Better quality products. Very reasonable prices compared to other shops in Shikohabad. Highly recommended for men's clothing!",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "Amit Kumar",
+      "rating": 5,
+      "date": "1 month ago",
+      "text": "Great collection of shirts and jeans. The staff is very helpful and the owner gives honest suggestions. Best garment shop in town.",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "Vikash Singh",
+      "rating": 5,
+      "date": "1 month ago",
+      "text": "Excellent service and delivery available. Bought a kurta for a wedding and it was great quality at a good price.",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "name": "Sachin Verma",
+      "rating": 4,
+      "date": "2 months ago",
+      "text": "Good variety of casual wear. Prices are affordable. Would love to see more premium brands added soon.",
+      "verified": false
+    },
+    {
+      "id": 5,
+      "name": "Deepak Yadav",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Best place for men's fashion in Shikohabad. Kerbside pickup is very convenient. Strongly recommended!",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "name": "Mohit Agarwal",
+      "rating": 5,
+      "date": "3 months ago",
+      "text": "Very nice collection of t-shirts and casual shirts. The quality is superb and prices are very competitive.",
+      "verified": true
+    },
+    {
+      "id": 7,
+      "name": "Nikhil Jain",
+      "rating": 4,
+      "date": "4 months ago",
+      "text": "Good store for formal wear. Delivery was on time. The fitting suggestions from staff were really helpful.",
+      "verified": false
+    },
+    {
+      "id": 8,
+      "name": "Ravi Pratap",
+      "rating": 5,
+      "date": "4 months ago",
+      "text": "Purchased jeans and shoes from here - both are excellent quality. Definitely the best men's store in this area.",
+      "verified": true
+    },
+    {
+      "id": 9,
+      "name": "Arjun Mishra",
+      "rating": 5,
+      "date": "5 months ago",
+      "text": "Amazing experience! The new collection of blazers is fantastic. Very professional and customer-friendly shop.",
+      "verified": true
+    },
+    {
+      "id": 10,
+      "name": "Pankaj Gupta",
+      "rating": 3,
+      "date": "5 months ago",
+      "text": "Decent store with good products. Some items were out of stock on my visit but the rest of the collection was good.",
+      "verified": false
+    }
+  ]
+}
